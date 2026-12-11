@@ -33,7 +33,7 @@
 ## 安装
 
 ```bash
-git clone <本仓库地址> starship-theme
+git clone https://github.com/Kexience/starship-theme.git
 cd starship-theme
 ./install.sh
 ```
